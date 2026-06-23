@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="assets/favicon-32x32.png" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Sabbir - About</title>
+</head>
+<body >
+<!---------- Navbar start -->
+<div class="w-full h-17.5 lg-px-20 md:px-10 px-5 navbar fixed top-0 bg-white/60 shadow-b shadow-md backdrop-blur-lg mx-auto shadow-b-md z-50">
+  <div class="navbar-start ">
+    <a class="btn btn-ghost text-xl uppercase">Sabbir Hasan</a>
+  </div>
+  <div class="navbar-center hidden lg:flex">
+    <ul class="menu menu-horizontal px-1 text-base">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="service.html">Service</a></li>
+        <li><a href="contact.html" class="bg-gray-200">Contact</a></li>
+    </ul>
+  </div>
+  <div class="navbar-end">
+    <a class="btn shadow-none group hover:text-white hover:bg-purple-300 hover:border-purple-500">
+        <i class="fa-brands fa-github"></i>
+        Github
+    </a>
+    <div class="dropdown relative">
+      <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+      </div>
+      <ul
+        tabindex="-1"
+        class="menu menu-md dropdown-content bg-base-100 rounded-box z-1 mt-3 w-40 p-2 shadow absoute right-2 text-base">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="service.html">Service</a></li>
+        <li><a href="contact.html" class="bg-gray-200">Contact</a></li>
+    </div>
+  </div>
+</div>
+<!---------- Navbar end -->
+
+<!---------- Page Title start -->
+<div class="w-full lg-px-20 md:px-10 px-5 py-20 bg-linear-180 from-white to-purple-300 mt-17.5">
+    <div class="flex flex-col justify-center items-center gap-5">
+        <h1 class="text-[50px] font-semibold">Contact</h1>
+        <p class="text-gray-600 max-w-300 text-center">Lorem ipsum dolor sit amet consectetur adipisicing elit. Debitis facere nemo deleniti consequatur recusandae ullam dolorem nam beatae quo, accusantium perspiciatis fuga saepe necessitatibus facilis ea at odio voluptate ab!</p>
+    </div>
+</div>
+<!---------- Page Title end -->
+
+
+
+
+<!---------- Special Skills start -->
+<div class="w-full lg-px-20 md:px-10 px-5 py-10  bg-white ">
+  <h2 class="text-center pb-10 text-4xl font-semibold">Contact Information</h2>
+  <div class="flex justify-center gap-8 flex-wrap text-center items-stretch">
+    <div class="p-8 rounded-md shadow-sm w-full max-w-100 border border-gray-100 flex flex-col gap-1.5 bg-white">
+      <h5 class="font-medium text-xl pb-1">Email address</h5>
+      <p>Sabbir@example.com</p>
+    </div>
+    <div class="p-8 rounded-md shadow-sm w-full max-w-100 border border-gray-100 flex flex-col gap-1.5 bg-white">
+      <h5 class="font-medium text-xl pb-1">Mobile Number</h5>
+      <p>+880 1700-000000</p>
+    </div>
+    <div class="p-8 rounded-md shadow-sm w-full max-w-100 border border-gray-100 flex flex-col gap-1.5 bg-white">
+      <h5 class="font-medium text-xl pb-1">Address</h5>
+      <p>Dhaka, Bangladesh -1216.</p>
+    </div>
+
+  </div>
+</div>
+<!---------- Slecial Skills end -->
+
+
+<!---------- Contact Form start -->
+<div class="w-full lg-px-20 md:px-10 px-5 py-10 bg-linear-180 from-white to-purple-300 mt-17.5">
+    <h1 class="text-[40px] text-center font-semibold pb-8">Contact With Us</h1>
+    <div class=" flex justify-center items-center">
+        <form action="" id="contactForm" class="p-8 border-1 border-gray-300 rounded-lg shadow-lg bg-white flex flex-col items-start justify-center gap-4 w-full max-w-150">
+            <div class="flex flex-col gap-1 w-full" >
+                <label class="text-lg font-medium" for="formName">Name *</label>
+                <input class="rounded-md p-3 border-gray-300" placeholder="Enter your name" type="text" id="formName" class="w-full">
+            </div>
+            <div class="flex flex-col gap-1 w-full">
+                <label class="text-lg font-medium" for="formEmail">Email *</label>
+                <input class="rounded-md p-3 border-gray-300" placeholder="Enter your email" type="email" id="formEmail">
+            </div>
+            <div class="flex flex-col gap-1 w-full">
+                <label class="text-lg font-medium" for="formNumber">Mobile number</label>
+                <input class="rounded-md p-3 border-gray-300" placeholder="Enter your number" type="text" id="formNumber">
+            </div>
+            <div class="flex flex-col gap-1 w-full">
+                <label class="text-lg font-medium" for="formAddress">Address</label>
+                <input class="rounded-md p-3 border-gray-300" placeholder="Enter your address" type="text" id="formAddress">
+            </div>
+            <div class="flex flex-col gap-1 w-full">
+                <label class="text-lg font-medium" for="massage">Massage *</label>
+                <textarea class="rounded-md p-3 border-gray-300" placeholder="Enter your massage" name="massage" id="formMassage"></textarea>
+            </div>
+            <button onclick="formValidation()" type="button" class=" py-3 px-7 rounded-md bg-blue-600 text-white font-medium ml-auto" id="formSubmit">Submit</button>
+            <div class="place-self-center">
+                <p id="formAlert" class=""></p>
+            </div>
+        </form>
+    </div>
+</div>
+<!---------- Contact Form end -->
+
+
+
+<!---------- Map start -->
+<div class="w-full lg-px-20 md:px-10 px-5 py-10  bg-white ">
+    <h1 class="text-[40px] text-center font-semibold pb-8">Map Location</h1>
+    <div class="  flex justify-center items-center">
+        <div class="p-5 rounded-lg  shadow-md border-1 border-gray-300 w-fit ">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4341.172956937282!2d90.35698813983356!3d23.801633937166645!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c0db8aa55db7%3A0xfb4d0a1864f6db2f!2sBangladesh%20Institute%20of%20Bank%20Management%20(BIBM)!5e0!3m2!1sen!2sbd!4v1782121256231!5m2!1sen!2sbd" width="850" height="500" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </div>
+</div>
+  <!---------- Map end -->  
+
+
+<!---------- Footerstart -->
+<footer class="footer footer-horizontal footer-center bg-base-200 text-base-content rounded p-10 bg-linear-180 from-whtie to-gray-300">
+  <nav>
+    <div class="uppercase text-gray-500 font-medium text-[20px] pb-2">Social</div>
+    <div class="grid grid-flow-col gap-4">
+      <a href="#">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          class="fill-current">
+          <path
+            d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"></path>
+        </svg>
+      </a>
+      <a href="#">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          class="fill-current">
+          <path
+            d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"></path>
+        </svg>
+      </a>
+      <a href="#">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          class="fill-current">
+          <path
+            d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"></path>
+        </svg>
+      </a>
+    </div>
+  </nav>
+  <aside>
+    <p>Copyright © 2026 - All right reserved by SABBIR HASAN</p>
+    <p id="showTime"></p>
+  </aside>
+</footer>
+<!---------- Footer end  -->
+
+<script src="scipt.js"></script>
+</body>
+</html>
+
